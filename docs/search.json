@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Check Out My Collection of Scientific Talks",
+    "section": "",
+    "text": "My Favorite Scientific Talks"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Quandong Pan (He/him)",
+    "section": "",
+    "text": "I am driven to understand the fundamental principles underlying biological processes like regeneration, pattern formation and multicellularity etc, through employing experimental and computational techniques, including scRNA‐seq, multi-omics integration, modeling the intricate dynamics of gene regulatory networks and the epigenetic landscape, ultimately seeking to control these systems through the combined power of systems biology and bioengineering."
+  },
+  {
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "Quandong Pan (He/him)",
+    "section": "",
+    "text": "I am driven to understand the fundamental principles underlying biological processes like regeneration, pattern formation and multicellularity etc, through employing experimental and computational techniques, including scRNA‐seq, multi-omics integration, modeling the intricate dynamics of gene regulatory networks and the epigenetic landscape, ultimately seeking to control these systems through the combined power of systems biology and bioengineering."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Unraveling the Complexity of Life",
+    "section": "",
+    "text": "Your browser does not support the video tag. \n\n\n\n\n\nBackground Video: Zebrafish embryo’s developing sensory nervous system (16 hours).  By: Dr. Elizabeth M. Haynes & Jiaye Henry He (University of Wisconsin - Madison).  First Place, 2018 Nikon Small World in Motion Competition."
+  },
+  {
+    "objectID": "posts/Cilia/index.html",
+    "href": "posts/Cilia/index.html",
+    "title": "The Beauty of Cilia",
+    "section": "",
+    "text": "Introduction\nBasic Biology of Cilia\nRole and Function\nWhere is it found\nDifferent forms of cilia in animals\nInteresting research findings\ntake home messages\nhave you ever wondered how does the cilia beating pattern form?\nwhy groups of cilia beating in one direction instead of another?\nwhat’s the role of mucus in shaping cilia beating polarity?\nwhat’s the molecular basis of cilia polarity?\nThese questions will be answered in the next post, stay tuned!\nif you enjoy reading my content, subscribe to my newsletter&gt;&gt;\n\n\n\nCitationBibTeX citation:@online{pan,\n  author = {Pan, Quandong},\n  title = {The {Beauty} of {Cilia}},\n  url = {https://quandongpan.github.io/posts/Cilia/},\n  langid = {en}\n}\nFor attribution, please cite this work as:\nPan, Quandong. n.d. “The Beauty of Cilia.” https://quandongpan.github.io/posts/Cilia/."
+  },
+  {
+    "objectID": "my-blog.html",
+    "href": "my-blog.html",
+    "title": "To be updated…",
+    "section": "",
+    "text": "You can find a range of different topics covered in my blog page, it serves both as a documentation of my personal growth and also educational resources to help make scientific knowledge more accessible, unveiling its beauty to the general public.\n\n\n\n\n\n\n\n\n\n\n\n\nThe Beauty of Cilia\n\n\n\nCilia\n\n\n\nblog post description\n\n\n\nQuandong Pan\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "CV.html",
+    "href": "CV.html",
+    "title": "Quandong Pan",
+    "section": "",
+    "text": "Download PDF LinkedIn"
+  },
+  {
+    "objectID": "CV.html#research-interests",
+    "href": "CV.html#research-interests",
+    "title": "Quandong Pan",
+    "section": "Research interests",
+    "text": "Research interests\nHow do cells coordinate to form patterns and regenerate tissues? I am interested in combining experiments and computational models to study how interactions among cells give rise to multicellular organization."
+  },
+  {
+    "objectID": "CV.html#research-experience",
+    "href": "CV.html#research-experience",
+    "title": "Quandong Pan",
+    "section": "Research experience",
+    "text": "Research experience\n\nBioinformatics and molecular genetics\nResearch internship · University of Freiburg\nIn a group studying stress responses and cellular signaling in C. elegans, I gained experience in fluorescence microscopy, phenotype analysis and survival analysis.\n\n\nAnimal behavior and epigenetics\nResearch internship · University Hospital Freiburg\nI analyzed the behavior of Harpegnathos saltator ants after colony separation as part of a study of how ants switch between social roles."
+  },
+  {
+    "objectID": "CV.html#education",
+    "href": "CV.html#education",
+    "title": "Quandong Pan",
+    "section": "Education",
+    "text": "Education\nLife Sciences · University of Freiburg\nSelected coursework includes cell biology, genetics and epigenetics, computational genomics and data science with R."
+  },
+  {
+    "objectID": "CV.html#skills-and-languages",
+    "href": "CV.html#skills-and-languages",
+    "title": "Quandong Pan",
+    "section": "Skills and languages",
+    "text": "Skills and languages\nProgramming R, Python and MATLAB\nTools RStudio, GitHub and NetLogo\nLanguages Chinese, English and German"
+  }
+]
